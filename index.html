@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Saiba tudo sobre a Missão Artemis III da NASA. O aguardado retorno da humanidade à superfície lunar, explorando o Polo Sul da Lua.">
+    <title>Artemis III | O Retorno da Humanidade à Lua</title>
+    
+    <!-- Pré-conexão para fontes do Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- CABEÇALHO E NAVEGAÇÃO -->
+    <header class="cabecalho">
+        <div class="container cabecalho-flex">
+            <div class="logo">
+                <h1>Artemis <span>III</span></h1>
+                <p>O Próximo Salto</p>
+            </div>
+
+            <!-- Truque do Checkbox para o Menu Mobile nativo em CSS -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Abrir menu de navegação">
+            <label for="menu-toggle" class="menu-hamburguer">
+                <span class="linha"></span>
+                <span class="linha"></span>
+                <span class="linha"></span>
+            </label>
+
+            <nav class="navegacao">
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#missao">A Missão</a></li>
+                    <li><a href="#infraestrutura">Veículos</a></li>
+                    <li><a href="#trajetoria">Trajetória</a></li>
+                    <li><a href="#galeria">Galeria</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <!-- HERO SECTION -->
+        <section id="inicio" class="hero">
+            <div class="hero-overlay">
+                <div class="container hero-conteudo">
+                    <span class="badge">Lançamento Previsto: 2026</span>
+                    <h2>O Retorno à Superfície Lunar</h2>
+                    <p>Pela primeira vez em mais de 50 anos, a humanidade pisará novamente na Lua. A missão Artemis III fará história ao explorar o inexplorado Polo Sul lunar, levando a primeira mulher e a primeira pessoa de cor à superfície do nosso satélite natural.</p>
+                    <a href="#missao" class="btn-primario">Explorar a Missão</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- INTRODUÇÃO E PROGRAMA ARTEMIS -->
+        <section id="missao" class="secao-padrao">
+            <div class="container">
+                <header class="secao-cabecalho">
+                    <h2>A Missão Artemis III</h2>
+                    <p>Muito mais que uma visita, o alicerce para a exploração profunda.</p>
+                </header>
+                
+                <div class="grid-2-colunas">
+                    <div class="cartao-info">
+                        <h3>Objetivos Principais</h3>
+                        <p>O foco da Artemis III não é apenas retornar, mas estabelecer as bases para uma presença científica de longo prazo na Lua. Os astronautas irão investigar regiões em sombra permanente que abrigam gelo de água, um recurso vital para futuras missões a Marte.</p>
+                        <ul class="lista-destaque">
+                            <li>Pouso seguro na região do Polo Sul.</li>
+                            <li>Coleta avançada de amostras geológicas lunares.</li>
+                            <li>Testes de mobilidade e suporte à vida na superfície.</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="cartao-info destaque">
+                        <h3>Cronograma Resumido</h3>
+                        <div class="linha-tempo">
+                            <div class="evento">
+                                <strong>Dia 1 a 3:</strong> Lançamento do SLS e injeção translunar.
+                            </div>
+                            <div class="evento">
+                                <strong>Dia 4 a 6:</strong> Viagem até a órbita lunar e acoplamento com o Starship HLS.
+                            </div>
+                            <div class="evento">
+                                <strong>Superfície (Aprox. 6 dias):</strong> Pouso, exploração extraveicular (EVA) e coleta de dados.
+                            </div>
+                            <div class="evento">
+                                <strong>Retorno:</strong> Ascensão, reacoplamento com a Orion e viagem de volta à Terra.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="divisor container">
+
+        <!-- INFRAESTRUTURA E VEÍCULOS -->
+        <section id="infraestrutura" class="secao-padrao bg-escuro">
+            <div class="container">
+                <header class="secao-cabecalho">
+                    <h2>Infraestrutura e Veículos</h2>
+                    <p>As maravilhas da engenharia que tornam a missão possível.</p>
+                </header>
+
+                <div class="grid-3-colunas">
+                    <!-- Foguete SLS -->
+                    <article class="cartao-veiculo">
+                        <div class="imagem-wrapper">
+                            <img src="imagens/sls-rocket.jpg" alt="Foguete Space Launch System (SLS) no complexo de lançamento" loading="lazy">
+                        </div>
+                        <div class="veiculo-conteudo">
+                            <h3>Foguete SLS</h3>
+                            <p>O Space Launch System é o foguete mais poderoso já construído pela NASA, projetado exclusivamente para missões no espaço profundo. Ele fornecerá a força bruta necessária para enviar a cápsula Orion à Lua.</p>
+                        </div>
+                    </article>
+
+                    <!-- Cápsula Orion -->
+                    <article class="cartao-veiculo">
+                        <div class="imagem-wrapper">
+                            <img src="imagens/orion-capsule.jpg" alt="Cápsula Orion no espaço" loading="lazy">
+                        </div>
+                        <div class="veiculo-conteudo">
+                            <h3>Cápsula Orion</h3>
+                            <p>A espaçonave que abrigará a tripulação durante as viagens de ida e volta. Projetada com sistemas de suporte à vida de última geração e um escudo térmico capaz de resistir à reentrada na atmosfera terrestre a 40.000 km/h.</p>
+                        </div>
+                    </article>
+
+                    <!-- Starship HLS -->
+                    <article class="cartao-veiculo">
+                        <div class="imagem-wrapper">
+                            <img src="imagens/starship-hls.jpg" alt="Human Landing System (Starship da SpaceX) na superfície lunar" loading="lazy">
+                        </div>
+                        <div class="veiculo-conteudo">
+                            <h3>Starship HLS</h3>
+                            <p>O Human Landing System, desenvolvido pela SpaceX, aguardará a Orion na órbita lunar. Dois astronautas farão a transferência para o HLS, que descerá até a superfície do Polo Sul lunar para a exploração.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- TRAJETÓRIA E EQUIPAMENTOS -->
+        <section id="trajetoria" class="secao-padrao">
+            <div class="container">
+                <div class="flex-reverso">
+                    <div class="texto-lateral">
+                        <h2>Trajes Axiom (AxEMU) e Exploração</h2>
+                        <p>Os astronautas usarão os novos trajes espaciais <strong>Axiom Extravehicular Mobility Unit (AxEMU)</strong>. Diferente das volumosas roupas da era Apollo, estes trajes oferecem altíssima flexibilidade, permitindo agachar, caminhar com naturalidade e manipular ferramentas geológicas com precisão.</p>
+                        <p>O local de pouso, próximo a crateras que nunca viram a luz do Sol, possui temperaturas extremas. Os equipamentos científicos embarcados analisarão a química do solo e focarão na extração de amostras de gelo de água, um passo crucial para a sustentabilidade de missões futuras.</p>
+                    </div>
+                    <div class="imagem-lateral">
+                        <img src="imagens/axiom-suit.jpg" alt="Novo traje espacial AxEMU desenhado pela Axiom Space" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALERIA DE IMAGENS -->
+        <section id="galeria" class="secao-padrao bg-escuro">
+            <div class="container">
+                <header class="secao-cabecalho">
+                    <h2>Galeria da Missão</h2>
+                    <p>Registros e renderizações oficiais da arquitetura Artemis.</p>
+                </header>
+
+                <div class="galeria-grid">
+                    <figure class="galeria-item">
+                        <img src="imagens/galeria-1.jpg" alt="Astronautas na superfície lunar observando a Terra" loading="lazy">
+                        <figcaption>Visão da Terra a partir do Polo Sul lunar.</figcaption>
+                    </figure>
+                    <figure class="galeria-item">
+                        <img src="imagens/galeria-2.jpg" alt="Montagem do Foguete SLS" loading="lazy">
+                        <figcaption>Foguete SLS sendo preparado no VAB.</figcaption>
+                    </figure>
+                    <figure class="galeria-item galeria-destaque">
+                        <img src="imagens/galeria-3.jpg" alt="Acoplamento da Orion com o Starship" loading="lazy">
+                        <figcaption>Orion e Starship HLS acoplados na Órbita de Halo Quase Retilínea (NRHO).</figcaption>
+                    </figure>
+                    <figure class="galeria-item">
+                        <img src="imagens/galeria-4.jpg" alt="Superfície congelada do polo sul" loading="lazy">
+                        <figcaption>Renderização do relevo acidentado do Polo Sul da Lua.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+        <div class="container">
+            <div class="rodape-grid">
+                <div class="rodape-info">
+                    <h3>Artemis III</h3>
+                    <p>Site educacional desenvolvido com base em informações oficiais da NASA sobre o programa Artemis.</p>
+                </div>
+                <div class="rodape-links">
+                    <h4>Navegação</h4>
+                    <ul>
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#missao">A Missão</a></li>
+                        <li><a href="#infraestrutura">Veículos</a></li>
+                    </ul>
+                </div>
+                <div class="rodape-links">
+                    <h4>Agências Parceiras</h4>
+                    <ul>
+                        <li>NASA</li>
+                        <li>ESA (Europa)</li>
+                        <li>CSA (Canadá)</li>
+                        <li>JAXA (Japão)</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="rodape-direitos">
+                <p>&copy; 2026 Artemis III - Para toda a humanidade. Imagens: NASA/SpaceX/Axiom Space.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

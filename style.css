@@ -1,0 +1,609 @@
+/* ==============================================================
+   VARIÁVEIS CSS (DESIGN SYSTEM PREMIUM)
+============================================================== */
+:root {
+    /* Paleta de Cores Estelares */
+    --cor-fundo: #020611;
+    --cor-fundo-secundario: #071022;
+    --cor-borda: #152445;
+    
+    --cor-texto: #a3b8cc;
+    --cor-texto-claro: #e6f0fa;
+    --cor-branco: #ffffff;
+    
+    /* Cores de Destaque NASA/Artemis */
+    --cor-destaque: #e3000f; /* NASA Red */
+    --cor-destaque-hover: #ff1a2b;
+    --cor-azul-artemis: #0b3d91; /* NASA Blue */
+    --cor-azul-claro: #266cf0;
+    
+    /* Tipografia Moderna */
+    --fonte-cabecalhos: 'Outfit', sans-serif;
+    --fonte-corpo: 'Inter', sans-serif;
+    
+    /* Dimensões */
+    --largura-maxima: 1200px;
+    --espacamento-secao: 80px 20px;
+}
+
+/* ==============================================================
+   RESET E CONFIGURAÇÕES GERAIS
+============================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    background-image: linear-gradient(rgba(2, 6, 17, 0.85), rgba(2, 6, 17, 0.85)), url('imagens/sls-rocket.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    color: var(--cor-texto);
+    font-family: var(--fonte-corpo);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+    height: auto;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 100%;
+    max-width: var(--largura-maxima);
+    margin: 0 auto;
+}
+
+/* ==============================================================
+   UTILITÁRIOS E BOTÕES
+============================================================== */
+.bg-escuro {
+    background-color: var(--cor-fundo-secundario);
+}
+
+.badge {
+    display: inline-block;
+    background-color: rgba(227, 0, 15, 0.15);
+    color: #ff4d5a;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    border: 1px solid rgba(227, 0, 15, 0.3);
+}
+
+.btn-primario {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--cor-destaque), #a3000b);
+    color: var(--cor-branco);
+    padding: 14px 32px;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-top: 20px;
+    font-family: var(--fonte-cabecalhos);
+}
+
+.btn-primario:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(227, 0, 15, 0.3);
+}
+
+.divisor {
+    border: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--cor-borda), transparent);
+    margin: 0 auto;
+}
+
+/* ==============================================================
+   CABEÇALHO E MENU RESPONSIVO (NATIVO)
+============================================================== */
+.cabecalho {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(2, 6, 17, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--cor-borda);
+    z-index: 1000;
+    padding: 15px 20px;
+}
+
+.cabecalho-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    font-family: var(--fonte-cabecalhos);
+    color: var(--cor-branco);
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+}
+
+.logo h1 span {
+    color: var(--cor-destaque);
+}
+
+.logo p {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--cor-azul-claro);
+}
+
+/* Truque do Checkbox (Menu Mobile) */
+.menu-toggle {
+    display: none;
+}
+
+.menu-hamburguer {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    cursor: pointer;
+    z-index: 1001;
+}
+
+.linha {
+    display: block;
+    width: 30px;
+    height: 3px;
+    background-color: var(--cor-branco);
+    border-radius: 2px;
+    transition: 0.3s ease;
+}
+
+/* Estado do Menu Mobile Fechado */
+.navegacao {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: var(--cor-fundo-secundario);
+    border-bottom: 1px solid var(--cor-borda);
+    display: none; /* Escondido por padrão no mobile */
+    flex-direction: column;
+}
+
+.navegacao ul {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap: 15px;
+}
+
+.navegacao a {
+    color: var(--cor-texto-claro);
+    font-family: var(--fonte-cabecalhos);
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: block;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    transition: color 0.3s;
+}
+
+.navegacao a:hover {
+    color: var(--cor-azul-claro);
+}
+
+/* Estado do Menu Mobile Aberto */
+.menu-toggle:checked ~ .navegacao {
+    display: flex;
+}
+
+/* Animação do Ícone Hamburguer */
+.menu-toggle:checked ~ .menu-hamburguer .linha:nth-child(1) {
+    transform: translateY(9px) rotate(45deg);
+}
+.menu-toggle:checked ~ .menu-hamburguer .linha:nth-child(2) {
+    opacity: 0;
+}
+.menu-toggle:checked ~ .menu-hamburguer .linha:nth-child(3) {
+    transform: translateY(-9px) rotate(-45deg);
+}
+
+/* ==============================================================
+   HERO SECTION
+============================================================== */
+.hero {
+    height: 100vh;
+    min-height: 600px;
+    background-image: linear-gradient(rgba(2, 6, 17, 0.4), rgba(2, 6, 17, 0.8));
+    display: flex;
+    align-items: center;
+    margin-top: 70px; /* Compensa o header fixo */
+}
+
+.hero-conteudo {
+    padding: 0 20px;
+}
+
+.hero h2 {
+    font-family: var(--fonte-cabecalhos);
+    color: var(--cor-branco);
+    font-size: 2.8rem;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    text-shadow: 0 4px 20px rgba(0,0,0,0.8);
+}
+
+.hero p {
+    color: var(--cor-texto-claro);
+    font-size: 1.1rem;
+    max-width: 600px;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.8);
+}
+
+/* ==============================================================
+   SEÇÕES GERAIS E GRIDS
+============================================================== */
+.secao-padrao {
+    padding: var(--espacamento-secao);
+}
+
+.secao-cabecalho {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.secao-cabecalho h2 {
+    font-family: var(--fonte-cabecalhos);
+    color: var(--cor-branco);
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.secao-cabecalho p {
+    color: var(--cor-azul-claro);
+    font-size: 1.1rem;
+}
+
+/* Grid 2 Colunas */
+.grid-2-colunas {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+.cartao-info {
+    background: rgba(11, 61, 145, 0.05);
+    border: 1px solid var(--cor-borda);
+    border-radius: 8px;
+    padding: 30px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.cartao-info:hover {
+    transform: translateY(-5px);
+    border-color: var(--cor-azul-claro);
+}
+
+.cartao-info h3 {
+    font-family: var(--fonte-cabecalhos);
+    color: var(--cor-branco);
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.lista-destaque {
+    margin-top: 20px;
+    padding-left: 20px;
+}
+
+.lista-destaque li {
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.lista-destaque li::before {
+    content: "▹";
+    color: var(--cor-destaque);
+    position: absolute;
+    left: -20px;
+    font-weight: bold;
+}
+
+/* Linha do Tempo Estilizada */
+.destaque {
+    background: linear-gradient(180deg, rgba(38, 108, 240, 0.1), rgba(2, 6, 17, 0));
+}
+
+.linha-tempo {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-left: 2px solid var(--cor-azul-claro);
+    padding-left: 20px;
+    margin-top: 20px;
+}
+
+.evento strong {
+    color: var(--cor-texto-claro);
+    display: block;
+    font-family: var(--fonte-cabecalhos);
+    margin-bottom: 5px;
+}
+
+/* Grid 3 Colunas (Veículos) */
+.grid-3-colunas {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+.cartao-veiculo {
+    background-color: var(--cor-fundo);
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid var(--cor-borda);
+    transition: box-shadow 0.3s ease;
+}
+
+.cartao-veiculo:hover {
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.imagem-wrapper {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+
+.imagem-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.cartao-veiculo:hover .imagem-wrapper img {
+    transform: scale(1.05);
+}
+
+.veiculo-conteudo {
+    padding: 25px;
+}
+
+.veiculo-conteudo h3 {
+    font-family: var(--fonte-cabecalhos);
+    color: var(--cor-branco);
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    border-bottom: 1px solid var(--cor-borda);
+    padding-bottom: 10px;
+}
+
+/* Flex Reverso (Trajetória) */
+.flex-reverso {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 40px;
+    align-items: center;
+}
+
+.texto-lateral h2 {
+    font-family: var(--fonte-cabecalhos);
+    color: var(--cor-branco);
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.texto-lateral p {
+    margin-bottom: 15px;
+}
+
+.imagem-lateral img {
+    border-radius: 8px;
+    border: 1px solid var(--cor-borda);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+}
+
+/* ==============================================================
+   GALERIA EM GRID
+============================================================== */
+.galeria-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.galeria-item {
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid var(--cor-borda);
+}
+
+.galeria-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    transition: transform 0.5s ease, filter 0.5s ease;
+    filter: brightness(0.8);
+}
+
+.galeria-item:hover img {
+    transform: scale(1.03);
+    filter: brightness(1);
+}
+
+.galeria-item figcaption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(transparent, rgba(0,0,0,0.9));
+    color: var(--cor-branco);
+    padding: 30px 20px 15px;
+    font-size: 0.9rem;
+    transform: translateY(100%);
+    transition: transform 0.3s ease;
+}
+
+.galeria-item:hover figcaption {
+    transform: translateY(0);
+}
+
+/* ==============================================================
+   RODAPÉ
+============================================================== */
+.rodape {
+    background-color: #010308;
+    border-top: 2px solid var(--cor-azul-artemis);
+    padding: 60px 20px 20px;
+}
+
+.rodape-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.rodape-info h3 {
+    font-family: var(--fonte-cabecalhos);
+    color: var(--cor-branco);
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.rodape-links h4 {
+    font-family: var(--fonte-cabecalhos);
+    color: var(--cor-texto-claro);
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+.rodape-links ul li {
+    margin-bottom: 10px;
+    transition: color 0.3s;
+}
+
+.rodape-links ul li a:hover {
+    color: var(--cor-azul-claro);
+}
+
+.rodape-direitos {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    font-size: 0.85rem;
+}
+
+/* ==============================================================
+   BREAKPOINTS (DESKTOP) - Acima de 768px
+============================================================== */
+@media screen and (min-width: 768px) {
+    /* Ajustes Gerais */
+    :root {
+        --espacamento-secao: 100px 40px;
+    }
+
+    /* Menu de Navegação - Layout Desktop */
+    .menu-hamburguer {
+        display: none; /* Esconde o botão hambúrguer */
+    }
+
+    .navegacao {
+        position: static;
+        display: block; /* Garante que o menu apareça sempre no desktop */
+        background: transparent;
+        border: none;
+        width: auto;
+    }
+
+    .navegacao ul {
+        flex-direction: row;
+        padding: 0;
+        gap: 30px;
+    }
+
+    .navegacao a {
+        padding: 5px 0;
+        border-bottom: 2px solid transparent;
+        font-size: 0.95rem;
+    }
+
+    .navegacao a:hover {
+        border-bottom-color: var(--cor-destaque);
+    }
+
+    /* Hero */
+    .hero h2 {
+        font-size: 4.5rem;
+    }
+
+    .hero p {
+        font-size: 1.2rem;
+    }
+
+    /* Grids */
+    .grid-2-colunas {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .grid-3-colunas {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .flex-reverso {
+        flex-direction: row;
+    }
+
+    .texto-lateral, .imagem-lateral {
+        flex: 1;
+    }
+
+    /* Galeria */
+    .galeria-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .galeria-destaque {
+        grid-column: span 2;
+        grid-row: span 2;
+    }
+    
+    .galeria-destaque img {
+        height: 100%;
+    }
+
+    /* Rodapé */
+    .rodape-grid {
+        grid-template-columns: 2fr 1fr 1fr;
+    }
+}
